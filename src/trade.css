@@ -1,0 +1,164 @@
+/* ===== trade.css — Skin зарah / Миний skin / админ тайлан / success popup ===== */
+.page-sub{max-width:62ch;margin:-8px 0 22px;color:var(--muted);line-height:1.7;font-size:14px}
+.page-sub b{color:var(--amber)}
+.state.empty-state{display:grid;justify-items:center;gap:12px;padding:44px 16px;color:var(--muted)}
+.notice{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:6px;margin-bottom:14px;font-size:13px}
+.notice.warn{background:rgba(240,217,138,.07);border:1px solid rgba(240,217,138,.28);color:#f0d98a}
+.notice a{color:var(--amber);text-decoration:underline}
+
+/* tags */
+.tag{display:inline-flex;align-items:center;padding:4px 9px;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border:1px solid transparent;white-space:nowrap}
+.tag-ok{background:#102414;color:var(--ok);border-color:#2b5a31}
+.tag-wait{background:rgba(240,217,138,.08);color:#f0d98a;border-color:rgba(240,217,138,.3)}
+.tag-bad{background:#2a1315;color:#ff9a9a;border-color:#6b2d31}
+.tag-info{background:rgba(42,143,155,.12);color:#7fd3de;border-color:rgba(42,143,155,.4)}
+.tag-mute{background:rgba(255,255,255,.04);color:#8fa0a8;border-color:#ffffff14}
+
+/* inventory */
+.inv-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:8px}
+.inv-card .product-art{height:170px}
+.inv-card .product-info{display:grid;gap:8px;align-content:start}
+.inv-price{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;color:var(--muted);padding-top:2px}
+.inv-price b{font-family:var(--display);font-weight:500;font-size:18px;letter-spacing:.03em;color:var(--amber)}
+.inv-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+.inv-actions .btn{justify-content:center;padding:10px 8px;font-size:11px}
+
+/* sell page */
+.sell-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:0 0 24px;border-top:1px solid #ffffff14}
+.sell-steps>div{display:grid;gap:5px;padding:18px 18px 4px 0}
+.sell-steps svg{color:var(--amber)}
+.sell-steps b{font-family:var(--display);font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:15px}
+.sell-steps span{font-size:12.5px;color:var(--muted);line-height:1.6}
+.sell-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+.sell-layout .form-card{display:grid;gap:14px}
+.sell-layout .form-card label,.sell-detail+label,.panel label{display:grid;gap:7px;font-size:12px;color:var(--muted)}
+.sell-layout .form-card input,.sell-layout .form-card select,.panel .two-col input,.panel label input,.form-card select{
+  width:100%;padding:12px 13px;border:1px solid var(--line);background:#0b1215;color:#fff;border-radius:6px;font:inherit;font-size:14px}
+.form-card select{appearance:auto}
+.card-title{font-family:var(--display);font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:18px;margin:0}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-card .full{width:100%;justify-content:center}
+
+.req-list{list-style:none;margin:0;padding:0;display:grid}
+.req-row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid #ffffff0f}
+.req-row:last-child{border-bottom:0}
+.req-main{display:grid;gap:3px;min-width:0}
+.req-main b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.req-main small{color:var(--muted);font-size:11.5px}
+.req-note{color:#f0d98a!important}
+.req-side{display:flex;align-items:center;gap:9px;flex:none}
+.req-side>b{font-family:var(--display);font-weight:500;letter-spacing:.03em;color:var(--amber);min-width:86px;text-align:right}
+
+/* success popup */
+.success-pop{text-align:center}
+.success-pop h2{margin:6px 0 4px}
+.check-anim{width:76px;height:76px;margin:0 auto 4px;display:block;filter:drop-shadow(0 0 22px rgba(143,220,140,.4))}
+.check-anim circle{fill:rgba(143,220,140,.08);stroke:var(--ok);stroke-width:2;stroke-dasharray:152;stroke-dashoffset:152;animation:draw .6s .05s ease-out forwards}
+.check-anim path{fill:none;stroke:var(--ok);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:draw .4s .55s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.balance-reveal{display:grid;gap:4px;margin:14px 0 4px;padding:16px;border-radius:8px;border:1px solid rgba(242,183,107,.3);background:linear-gradient(180deg,rgba(242,183,107,.1),rgba(242,183,107,.02))}
+.balance-reveal span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.balance-reveal strong{font-family:var(--display);font-weight:500;font-size:38px;letter-spacing:.03em;color:var(--amber);font-variant-numeric:tabular-nums}
+.success-pop .modal-actions{justify-content:center}
+.balance-num{display:inline-block;animation:balpop .7s ease-out}
+@keyframes balpop{0%{transform:scale(1.35);color:var(--ok);text-shadow:0 0 18px rgba(143,220,140,.7)}100%{transform:none}}
+
+/* qpay test */
+.qp-btns{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.qp-test{box-shadow:0 0 0 1px rgba(143,220,140,.35),0 8px 26px -10px rgba(143,220,140,.5)!important;background:linear-gradient(180deg,#9be29a,#58b862)!important;border-color:#58b862!important;color:#06200a!important}
+.qp-testnote{display:flex;align-items:center;gap:6px;margin:0;max-width:40ch;font-size:11px;color:#8fdc8c;line-height:1.5;text-align:left}
+
+/* admin */
+.sell-detail{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;margin-bottom:12px}
+.sell-detail img{width:150px;max-height:110px;object-fit:contain;background:#070c0f;border-radius:6px;padding:8px}
+.sell-detail:not(:has(img)){grid-template-columns:1fr}
+.report-legend{display:flex;gap:18px;font-size:12px;color:var(--muted);margin:4px 0 12px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
+.dot.sold{background:var(--amber)}.dot.bought{background:var(--teal)}
+.report-bars{display:flex;align-items:flex-end;gap:10px;height:190px;padding:10px 4px 0;margin-bottom:18px;border-bottom:1px solid #ffffff14;overflow-x:auto}
+.rb-col{flex:1 0 34px;display:grid;grid-template-rows:1fr auto;gap:6px;height:100%;min-width:34px}
+.rb-bars{display:flex;align-items:flex-end;justify-content:center;gap:3px;height:100%}
+.rb-bars span{position:relative;flex:1;max-width:18px;min-height:2px;border-radius:3px 3px 0 0;transition:height .5s}
+.rb-bars em{position:absolute;top:-16px;left:50%;transform:translateX(-50%);font-style:normal;font-size:10px;color:#cbd6dc}
+.bar-sold{background:linear-gradient(180deg,#f8cd8a,#e4872f)}
+.bar-bought{background:linear-gradient(180deg,#5cc3d0,#2a8f9b)}
+.rb-col small{text-align:center;font-size:10px;color:var(--muted);white-space:nowrap;padding-bottom:6px}
+.kpis{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+
+@media(max-width:980px){.inv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sell-layout{grid-template-columns:1fr}}
+@media(max-width:600px){
+  .inv-grid{grid-template-columns:1fr}
+  .sell-steps{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .req-row{flex-direction:column;align-items:flex-start}
+  .req-side{width:100%;justify-content:space-between}
+  .sell-detail{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){.check-anim circle,.check-anim path{animation:none;stroke-dashoffset:0}.balance-num{animation:none}}
+
+/* header: шинэ цэс нэмэгдсэн тул нэг мөрөнд багтаана */
+.site-header nav{display:flex;align-items:center;gap:clamp(12px,1.5vw,24px);flex-wrap:nowrap}
+.site-header nav a{white-space:nowrap;letter-spacing:.12em;font-size:11px}
+.balance-pill,.balance-pill span{white-space:nowrap}
+@media(max-width:1380px){.site-header nav a[href^="/#"]{display:none}}
+.admin-modal label{margin-top:12px}
+.report-bars{padding-top:26px}
+
+/* Картын зураг (агент гэх мэт өндөр зураг) хүрээнээсээ халихгүй */
+.product-art{overflow:hidden;contain:paint}
+.product-art img{position:absolute;inset:0;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;padding:14px;box-sizing:border-box}
+.product-art small{z-index:2}
+
+/* Float хэмжүүр: skin-д байхгүй муж (0 – min) бүдэгрэнэ */
+.gauge .bar{position:relative}
+.gauge .bar-na{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#1f8f4acc,#3fd17acc);box-shadow:0 0 14px #3fd17a66;pointer-events:none;border-radius:inherit;transition:width .08s linear}
+
+/* Профайл → Steam inventory */
+.steam-inv{margin-top:22px}
+.si-meta{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;color:var(--muted);font-size:12px;margin:10px 0 14px}
+.si-meta b{color:#f2b76b}
+.si-search{margin-left:auto;display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:#0c1317}
+.si-search input{background:none;border:0;color:#fff;outline:0;width:140px}
+.si-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.si-card{display:grid;gap:8px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--panel);align-content:start}
+.si-card h4{font-size:12.5px;line-height:1.3;min-height:32px;margin:0}
+.si-img{height:110px;display:grid;place-items:center;border-radius:8px;background:radial-gradient(ellipse,#3c352a,#11171b 70%)}
+.si-img img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 8px 10px #000a)}
+.si-price{font-family:'Oswald',sans-serif;color:#f2b76b;font-size:16px}
+.si-price small{color:var(--muted);font-family:Inter,sans-serif;font-size:11px}
+.inv-ok{margin:10px 0;padding:10px 12px;border:1px solid #3f6b46;background:#12201a;color:#9fe0a8;border-radius:8px;font-size:13px}
+.spin{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Зах зээл → skin дэлгэрэнгүй цонх */
+.pm{max-width:760px;width:calc(100% - 28px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0;padding:0;overflow:hidden}
+.pm-art{height:100%;min-height:340px;border-radius:0}
+.pm-art img{padding:22px}
+.pm-body{padding:28px 26px;display:grid;gap:14px;align-content:start}
+.pm-body h2{margin:0;font-family:'Oswald',sans-serif;letter-spacing:.03em;font-size:26px;line-height:1.15}
+.pm-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pm-facts div{border:1px solid var(--line);background:#0c1317;border-radius:8px;padding:8px 10px;display:grid;gap:2px}
+.pm-facts span{font-size:10.5px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.pm-facts b{font-size:13px}
+.pm-gauge .bar{position:relative;display:flex;height:10px;border-radius:99px;overflow:hidden}
+.pm-gauge .bar i{display:block;height:100%}
+.pm-gauge .pin{position:absolute;top:-3px;bottom:-3px;width:2px;background:#fff;box-shadow:0 0 8px #fff}
+.pm-gauge .ticks{display:flex;font-size:10px;color:var(--muted);margin-top:6px}
+.pm-gauge .ticks span{text-align:center;overflow:visible;white-space:nowrap}
+.pm-note{color:#c4ced7;display:block;margin-top:8px}
+.pm-desc{color:var(--muted);font-size:13px;margin:0}
+.pm-buy{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:4px;padding-top:14px;border-top:1px solid var(--line)}
+.pm-buy strong{font-family:'Oswald',sans-serif;font-size:26px;color:#f2b76b}
+@media(max-width:720px){.pm{grid-template-columns:1fr;max-height:92vh;overflow:auto}.pm-art{min-height:220px;height:220px}}
+
+/* Сагс: зурагтай мөр, мөрийн нийлбэр */
+.cart-row{align-items:center}
+.cart-item{display:flex;align-items:center;gap:14px;min-width:0;flex:1}
+.cart-item>.cart-info{display:grid;gap:5px;min-width:0}
+.cart-thumb{width:92px;height:68px;flex:none;border-radius:10px;overflow:hidden;font-size:28px;display:grid;place-items:center;position:relative}
+.cart-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:6px;box-sizing:border-box}
+.cart-thumb::after{display:none}
+.cart-row>div.cart-item:first-child{display:flex;gap:14px}
+.cart-side{display:flex;align-items:center;gap:18px}
+.cart-line{font-family:'Oswald',sans-serif;color:#f2b76b;font-size:17px;min-width:110px;text-align:right}
+.quantity button:disabled{opacity:.35;cursor:not-allowed}
+@media(max-width:640px){.cart-row{flex-direction:column;align-items:stretch}.cart-side{justify-content:space-between}.cart-thumb{width:76px;height:58px}}
